@@ -1,69 +1,36 @@
+<table>
+<tr>
 
-# Hi, I'm Srusti 👋
+<td width="30%">
 
-I'm a Computer Science Engineering student interested in
-Artificial Intelligence, Software Development, and Problem Solving.
+<b>SRUSTI DK</b>
 
-## 💻 Tech Stack
+CSE Student  
+AI & Software Development  
+DSA • AI/ML • Full Stack
 
-### Frontend
-- HTML
-- CSS
-- JavaScript
-- React
-- Tailwind CSS
+</td>
 
-### Backend
-- Node.js
-- Express.js
-- FastAPI
-- REST APIs
+<td width="70%">
 
-### Programming Languages
-- C++
-- Java
-- Python
-- JavaScript
+<b>Frontend</b> : HTML5, CSS3, JavaScript, React, Tailwind CSS
 
-### Databases
-- MongoDB
-- MySQL
-- PostgreSQL
+<b>Backend</b> : Node.js, Express.js, FastAPI, REST APIs
 
-### AI / ML
-- OpenAI API
-- Gemini API
-- Ollama
-- TensorFlow
+<b>Languages</b> : C++, Java, Python
 
-### Tools & Technologies
-- Git
-- GitHub
-- Docker
-- VS Code
-- Figma
-- Postman
-- Vercel
-- Render
+<b>Databases</b> : MongoDB, MySQL, PostgreSQL
 
-## 🚀 Currently Learning
+<b>AI / ML</b> : Gemini API, OpenAI API, Ollama
 
-- Data Structures & Algorithms
-- Artificial Intelligence
-- Machine Learning
-- Full-Stack Development
-- Cloud & DevOps
+<b>Cloud</b> : Vercel, Render
 
-## 📌 Projects
+<b>Tools</b> : Git, GitHub, Docker, VS Code, Figma, Postman
 
-- 🎬 CineMatch — Movie Recommendation System
-- 🤖 AutoPatch — Autonomous DevOps Agent
-- 🔍 ImageSense — OCR & Image Processing
+</td>
 
-
-## 📫 Connect With Me
-
-- GitHub: [Srusti-dk03](https://github.com/Srusti-dk03)
+</tr>
+</table>
 
 <!--
 **Srusti-dk03/Srusti-dk03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
