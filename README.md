@@ -1,48 +1,65 @@
+
 <table>
 <tr>
+<td width="30%" align="center">
 
-<td width="30%">
+<h2>SRUSTI DK</h2>
 
-<b>SRUSTI DK</b>
+CSE Student
 
-CSE Student  
-AI & Software Development  
-DSA • AI/ML • Full Stack
+AI & Software Development
+
+DSA · AI/ML · Full Stack
+
+<br/>
+
+<sub>Building ideas into working software.</sub>
 
 </td>
 
 <td width="70%">
 
-<b>Frontend</b> : HTML5, CSS3, JavaScript, React, Tailwind CSS
+**💻 Frontend**
 
-<b>Backend</b> : Node.js, Express.js, FastAPI, REST APIs
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
 
-<b>Languages</b> : C++, Java, Python
+<br/>
 
-<b>Databases</b> : MongoDB, MySQL, PostgreSQL
+**⚙️ Backend**
 
-<b>AI / ML</b> : Gemini API, OpenAI API, Ollama
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" />
 
-<b>Cloud</b> : Vercel, Render
+<br/>
 
-<b>Tools</b> : Git, GitHub, Docker, VS Code, Figma, Postman
+**⌨️ Languages**
+
+<img src="https://skillicons.dev/icons?i=cpp,java,python" />
+
+<br/>
+
+**🗄️ Databases**
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" />
+
+<br/>
+
+**✦ AI / ML**
+
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" />
+
+<br/>
+
+**☁️ Cloud**
+
+<img src="https://skillicons.dev/icons?i=vercel,aws" />
+
+<br/>
+
+**🛠️ Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,figma,postman" />
 
 </td>
-
 </tr>
 </table>
 
-<!--
-**Srusti-dk03/Srusti-dk03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
