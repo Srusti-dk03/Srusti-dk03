@@ -2,6 +2,7 @@
 <div align="center">
 
 # SRUSTI DK
+<img src="YOUR_IMAGE_URL" width="75%" alt="Minimal ringed planet illustration"/>
 **Computer Science Student | Software Developer**
 
 AI & Software Development · DSA · Full Stack
