@@ -1,48 +1,84 @@
-<table>
-<tr>
 
-<td width="30%">
+<div align="center">
 
-<b>SRUSTI DK</b>
+<img src="./assets/space-banner.svg" width="100%" alt="Midnight Cosmos Banner"/>
 
-CSE Student  
-AI & Software Development  
-DSA • AI/ML • Full Stack
+<br/>
 
-</td>
+# Hi, I'm Srusti 👋
 
-<td width="70%">
+### Computer Science Student | Backend Developer
 
-<b>Frontend</b> : HTML5, CSS3, JavaScript, React, Tailwind CSS
+*Building things, one commit at a time.*
 
-<b>Backend</b> : Node.js, Express.js, FastAPI, REST APIs
+[![GitHub](https://img.shields.io/badge/GitHub-181824?style=flat-square&logo=github&logoColor=white)](https://github.com/Srusti-dk03)
 
-<b>Languages</b> : C++, Java, Python
+</div>
 
-<b>Databases</b> : MongoDB, MySQL, PostgreSQL
+---
 
-<b>AI / ML</b> : Gemini API, OpenAI API, Ollama
+## ✦ About Me
 
-<b>Cloud</b> : Vercel, Render
+I'm Srusti, a Computer Science Engineering student interested in building reliable software and exploring how systems work behind the scenes.
 
-<b>Tools</b> : Git, GitHub, Docker, VS Code, Figma, Postman
+- Currently exploring **Backend Development & System Design**
+- Working with **Python, C++, JavaScript and Node.js**
+- Interested in **DSA, databases and scalable applications**
+- Always learning something new and building along the way.
 
-</td>
+---
 
-</tr>
-</table>
+## ✦ Tech Stack
 
-<!--
-**Srusti-dk03/Srusti-dk03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Languages**
 
-Here are some ideas to get you started:
+![Languages](https://skillicons.dev/icons?i=cpp,python,java,js,ts)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Development**
+
+![Development](https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,tailwind)
+
+**Databases & Tools**
+
+![Tools](https://skillicons.dev/icons?i=mongodb,mysql,postgres,docker,git,github,postman,vscode,figma)
+
+**Cloud & AI**
+
+![Cloud](https://skillicons.dev/icons?i=vercel,aws)
+
+---
+
+## ✦ Featured Projects
+
+A few things I've been working on:
+
+- **CineMatch** – Movie recommendation platform.
+- **AutoPatch** – AI-assisted DevOps project.
+- **Image Sensor** – Image processing and scanning project.
+
+Explore more in my [repositories](https://github.com/Srusti-dk03?tab=repositories).
+
+---
+
+## ✦ GitHub Universe
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Srusti-dk03&show_icons=true&theme=transparent&hide_border=true&title_color=c58da3&icon_color=c58da3&text_color=c9c5d1" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Srusti-dk03&layout=compact&theme=transparent&hide_border=true&title_color=c58da3&text_color=c9c5d1" />
+
+</div>
+
+---
+
+<div align="center">
+
+### ✦ Find me around the universe
+
+[![GitHub](https://img.shields.io/badge/GitHub-181824?style=flat-square&logo=github&logoColor=white)](https://github.com/Srusti-dk03)
+
+*Somewhere between logic and imagination.*
+
+</div>
+
