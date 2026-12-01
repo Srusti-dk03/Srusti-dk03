@@ -57,33 +57,29 @@ Hey! I'm Srusti, a Computer Science Engineering student interested in software d
 
 ---
 
-## ✦ Featured Projects
 
-<div align="center">
-
-<a href="https://github.com/Srusti-dk03/CineMatch_back">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Srusti-dk03&repo=CineMatch_back&theme=transparent&hide_border=true" />
-</a>
-
-<a href="https://github.com/Srusti-dk03/image-sensor">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Srusti-dk03&repo=image-sensor&theme=transparent&hide_border=true" />
-</a>
-
-<a href="https://github.com/Srusti-dk03">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Srusti-dk03&repo=leetcode-solutions&theme=transparent&hide_border=true" />
-</a>
 
 </div>
 
 ---
 
-## ✦ GitHub Statistics
+---
+
+## ✦ Featured Projects
+
+| Project | Description |
+|---|---|
+| [CineMatch](https://github.com/Srusti-dk03/CineMatch_back) | Movie recommendation platform |
+| [Image Sensor](https://github.com/Srusti-dk03/image-sensor) | Image processing project |
+| [LeetCode Solutions](https://github.com/Srusti-dk03/leetcode-solutions) | DSA practice and solutions |
+
+---
+
+## ✦ GitHub
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Srusti-dk03&show_icons=true&theme=transparent&hide_border=true&title_color=c58da3&icon_color=c58da3&text_color=c9c5d1" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Srusti-dk03&layout=compact&theme=transparent&hide_border=true&title_color=c58da3&text_color=c9c5d1" />
+[![GitHub](https://img.shields.io/badge/Explore_My_Repositories-181824?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Srusti-dk03?tab=repositories)
 
 </div>
 
@@ -96,7 +92,6 @@ Hey! I'm Srusti, a Computer Science Engineering student interested in software d
 <a href="https://github.com/Srusti-dk03">
 <img src="https://img.shields.io/badge/GitHub-181824?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
 <a href="mailto:srustidk006@gmail.com">
 <img src="https://img.shields.io/badge/Email-181824?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
 </a>
@@ -106,3 +101,4 @@ Hey! I'm Srusti, a Computer Science Engineering student interested in software d
 *Thanks for stopping by!*
 
 </div>
+
